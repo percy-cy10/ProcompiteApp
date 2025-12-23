@@ -1,0 +1,7 @@
+export { authService } from './auth.service.js'
+export { aeoService } from './aeo.service.js'
+export { comunicadoService } from './comunicado.service.js'
+export { configuracionService } from './configuracion.service.js'
+export { convocatoriaService } from './convocatoria.service.js'
+export { evaluacionService } from './evaluacion.service.js'
+export { publicService } from './public.service.js'
